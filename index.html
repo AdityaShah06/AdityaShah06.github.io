@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Shah</title>
+<meta name="description" content="Three software projects by Aditya Shah, a student at Truman State University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Schibsted+Grotesk:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#510c76;--lilac:#e9dcf5;--ink:#1d1228;--paper:#fdfcfe;--mint:#d5efdf;--pine:#0f4a35;--amber:#ffbe3d;--grass:#2f6b34;--cream-box:#fffbe8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{background:var(--purple);color:#fff;padding:clamp(3rem,9vw,7rem) 0 clamp(2.5rem,6vw,4.5rem)}
+h1{font-weight:900;font-size:clamp(3.75rem,15vw,11.5rem);line-height:.86;letter-spacing:-.045em;margin:0 0 2.5rem}
+.intro{font-size:clamp(1.2rem,2.4vw,1.6rem);line-height:1.35;max-width:32em;margin:0 0 1.75rem}
+.links{display:flex;flex-wrap:wrap;gap:1.5rem;margin:0;padding:0;list-style:none;font-weight:700}
+section{padding:clamp(3rem,7vw,5.5rem) 0}
+h2{font-weight:900;font-size:clamp(2.5rem,7vw,4.75rem);line-height:1;letter-spacing:-.03em;margin:0 0 .5rem}
+.tag{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.3;font-weight:500;margin:0 0 2rem;max-width:30em}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.grid p{margin:0 0 1rem;max-width:36em}
+.stack{font-size:.95rem;opacity:.85}
+.act{font-weight:700;display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.25rem}
+#parse{background:var(--mint);color:var(--pine)}
+.bill{background:#fff;padding:1.5rem;border:2px solid var(--pine)}
+.bill h3,.game h3{margin:0 0 1rem;font-size:1.1rem}
+.bill label{display:block;font-weight:500}
+.bill input{width:100%;accent-color:var(--pine);margin:.5rem 0 1.25rem;height:2rem}
+.bill dl{display:grid;grid-template-columns:1fr auto;gap:.25rem 1rem;margin:0 0 1rem}
+.bill dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.pay{border-top:2px solid var(--pine);padding-top:.75rem;display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.pay strong{font-size:clamp(2.25rem,6vw,3.25rem);font-weight:900;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.note{font-size:.9rem;margin:.75rem 0 0}
+#flare{background:var(--ink);color:#fff}
+#flare h2{color:var(--amber)}
+.signals{list-style:none;margin:0;padding:0}
+.signals li{padding:.6rem 0;border-bottom:1px solid #ffffff40}
+.signals li:last-child{border:0}
+#truman{background:var(--grass);color:#fff}
+.game{background:var(--cream-box);color:var(--ink);border:6px solid var(--ink);box-shadow:0 0 0 4px #fff inset;padding:1.5rem;font-family:"Press Start 2P",monospace;font-size:.72rem;line-height:1.9}
+.game h3{font:inherit;font-size:.72rem}
+.moves{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.25rem}
+.moves button{font:inherit;font-size:.62rem;line-height:1.6;background:#fff;color:var(--ink);border:3px solid var(--ink);padding:.5rem .6rem;cursor:pointer;text-align:left}
+.moves button[aria-pressed=true]{background:var(--ink);color:#fff}
+.hit{margin:0;min-height:7.5em}
+.meter{height:14px;border:3px solid var(--ink);margin:.75rem 0 0;background:#fff}
+.meter i{display:block;height:100%;background:var(--grass);transition:width .25s steps(6)}
+footer{padding:2rem 0;font-size:.95rem}
+@media (max-width:48rem){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.meter i{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Aditya<br>Shah</h1>
+<p class="intro">I study computer science and data science at Truman State University, and I like building software that takes something confusing and makes it clear. Here are three things I've made.</p>
+<ul class="links">
+<li><a href="https://github.com/AdityaShah06">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/aditya-shah-58160827a">LinkedIn</a></li>
+</ul>
+</div></header>
+<main>
+<section id="parse"><div class="wrap">
+<h2>Parse</h2>
+<p class="tag">Tells you what a medical event would actually cost under your health insurance.</p>
+<div class="grid">
+<div>
+<p>I built Parse for TigerHacks 2026, where the theme was health. You upload your plan's benefits summary or pick a real Missouri marketplace plan, and it runs a year of care through your coverage. It also finds in-network care, compares drug prices, and helps you appeal a denied claim.</p>
+<p>The rule I cared most about: AI reads the documents and explains them, but it never does the math. One deterministic engine computes every dollar, and any AI sentence with a number that didn't come from the engine or the plan gets dropped.</p>
+<p class="stack">Next.js, React, TypeScript, Gemini API, Google Maps Platform, Vercel. 168 unit tests.</p>
+<p class="act"><a href="https://parse-ochre.vercel.app">Open the live app</a><a href="https://github.com/AdityaShah06/parse">Read the code</a></p>
+</div>
+<form class="bill" onsubmit="return false">
+<h3>Try the cost formula</h3>
+<label for="amt">Hospital bill: <span id="amtv"></span></label>
+<input id="amt" type="range" min="0" max="60000" step="250" value="9000">
+<dl>
+<dt>Deductible portion</dt><dd id="ded"></dd>
+<dt>Your 20% of the rest</dt><dd id="coin"></dd>
+</dl>
+<div class="pay"><span>You pay</span><strong id="pay"></strong></div>
+<p class="note">Example plan: $1,500 deductible, 20% coinsurance, $6,000 out-of-pocket maximum. Drag past $24,000 to see the maximum kick in.</p>
+</form>
+</div>
+</div></section>
+<section id="flare"><div class="wrap">
+<h2>Flare</h2>
+<p class="tag">Warns university advisors when a student is starting to slip, and explains why.</p>
+<div class="grid">
+<div>
+<p>Flare watches assignment and grade activity from Canvas and Brightspace, scores each student's dropout risk, and pushes updates to an advisor dashboard over WebSockets. It can also draft a personal note to the student.</p>
+<p>Every score comes with a SHAP breakdown, so an advisor sees what is driving it. The gradient boosting model reached 0.80 AUC on a held-out test set. It was trained on 3,000 synthetic records, so that number shows the pipeline works, not how it would do with real students.</p>
+<p class="stack">Python, scikit-learn, SHAP, FastAPI, SQLite, Next.js 14, Claude API.</p>
+<p class="act"><a href="https://github.com/AdityaShah06/Flare">Read the code</a></p>
+</div>
+<div>
+<h3 style="margin:0 0 .5rem;font-size:1.1rem">The seven signals it looks at</h3>
+<ul class="signals">
+<li>Share of assignments missed</li>
+<li>Missed assignments in a row</li>
+<li>Average grade</li>
+<li>Lowest grade</li>
+<li>How much grades vary</li>
+<li>Submission pace</li>
+<li>Credit hours</li>
+</ul>
+</div>
+</div>
+</div></section>
+<section id="truman"><div class="wrap">
+<h2>Truman Showdown</h2>
+<p class="tag">A silly two-player duel on the Truman State Quad where you can type any move you want.</p>
+<div class="grid">
+<div>
+<p>I made this in Godot 4 for ACM Code-a-thon, themed around vector databases. Pick IMPROVISE, type anything, and the game embeds your text, finds the closest real move by meaning, and performs it under the name you typed. A better match hits harder.</p>
+<p>If the ChromaDB sidecar is down, the game switches to a small search written in GDScript, so it never breaks. Losers turn into ragdolls and crumple in slow motion.</p>
+<p class="stack">Godot 4, GDScript, Python, ChromaDB, all-MiniLM-L6-v2.</p>
+<p class="act"><a href="https://github.com/AdityaShah06/truman-showdown">Read the code</a></p>
+</div>
+<div class="game">
+<h3>Real results from the game. Pick a move:</h3>
+<div class="moves" id="moves"></div>
+<p class="hit" id="hit" aria-live="polite"></p>
+<div class="meter" aria-hidden="true"><i id="bar"></i></div>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">Aditya Shah, Truman State University, class of May 2027.</div></footer>
+<script>
+const $=id=>document.getElementById(id),usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+function bill(){const A=+$('amt').value,D=1500,c=.2,M=6000,d=Math.min(A,D),co=c*(A-d);
+$('amtv').textContent=usd(A);$('ded').textContent=usd(d);$('coin').textContent=usd(co);$('pay').textContent=usd(Math.min(d+co,M));}
+$('amt').addEventListener('input',bill);bill();
+const R=[['yeet my laptop','Laptop Yeet',.64],['file a noise complaint','Noise Complaint',.59],['drink coffee','Chug Cold Brew',.47],['take a nap','Power Nap',.46],['summon a demon','Summon a Thunderstorm',.38],["throw my mom's lasagna",'Throw Food',.35]];
+const box=$('moves');
+function pick(i,btn){[...box.children].forEach(b=>b.setAttribute('aria-pressed',b===btn));const [t,m,s]=R[i];
+$('hit').textContent=`"${t}" matched ${m}. Similarity ${s.toFixed(2)}, so power is ${Math.min(.5+s,1.4).toFixed(2)}x.`;$('bar').style.width=s*100+'%';}
+R.forEach((r,i)=>{const b=document.createElement('button');b.type='button';b.textContent=r[0];b.onclick=()=>pick(i,b);box.append(b);});
+pick(0,box.children[0]);
+</script>
+</body>
+</html>
